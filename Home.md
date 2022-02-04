@@ -1,6 +1,6 @@
 # Unity系参考URLはここ
 
-[ここから](https://github.com/1chi5o/URLs.wiki.git)
+[ここから](https://github.com/1chi5o/URLs/wiki/UnityURL)
 # 音楽系参考URLはここ
 
 `### ここから`

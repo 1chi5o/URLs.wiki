@@ -236,4 +236,26 @@
 
 ***
 
-[]()
+[BIGGEST SALE EVER](https://www.asset-sale.net/entry/BIGGEST_SALE_EVER_10)
+
+***
+
+[Unity ショップのUI設計](https://yasuaki-ohama.hatenablog.com/entry/2016/07/06/235528)
+
+***
+
+[Unity実装11　ガチャ機能](https://note.com/u1lab/n/ne8cb7369d267)
+
+***
+
+[アイテムショップの実装](https://teratail.com/questions/167238)
+
+***
+
+[鍛冶屋やアイテムショップ等のコマンド画面作成例](https://goodlucknetlife.com/unity-design-rpg-shop-command/)
+
+***
+
+[Game Server Services で所持品を管理](https://qiita.com/kazutomo/items/411e4a6c00b51865fe43)
+
+***

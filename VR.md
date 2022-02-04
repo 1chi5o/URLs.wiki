@@ -120,3 +120,10 @@
 
 ***
 
+[世界一(?)スマートにVTuberになるシステムをマッハ開発した](https://qiita.com/iwaken71/items/f232f498522198a17930)
+
+***
+
+[人型3Dモデルが作れるAdobe Fuseの特徴](https://www.crossroad-tech.com/entry/AdobeCC_Fuse_Mixamo)
+
+***

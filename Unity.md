@@ -187,3 +187,37 @@
 [ChucK,Chunity](https://www.asset-sale.net/entry/Chunity%3A_ChucK_For_Unity)
 
 ***
+
+[レイマーチングするシェーダ](https://tips.hecomi.com/entry/2016/10/11/225541)
+
+***
+
+[Mich-L](https://unity.com/ja/demos/mich-l-cinematics)
+
+***
+
+[Unity HDRP](https://learning.unity3d.jp/4964/)
+
+***
+
+[Unity VJ Shader Slide](https://github.com/kaiware007/UnityVJShaderSlide20181108)
+
+***
+
+[Unityを使ったVJでよく使うイメージエフェクト集](https://learning.unity3d.jp/1626/)
+
+***
+
+[HDRPで実現する高品質ゲームグラフィックス 前](https://learning.unity3d.jp/5436/)
+
+***
+
+[HDRPで実現する高品質ゲームグラフィックス　後](https://learning.unity3d.jp/5442/)
+
+***
+
+[BRDG20180827](https://github.com/fand/BRDG20180827)
+
+***
+
+[]()

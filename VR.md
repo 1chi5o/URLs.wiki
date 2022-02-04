@@ -109,3 +109,14 @@
 
 
 ***
+
+[VRoidStudio（VRMファイル）キャラでアニメーション](https://yuyu-log.com/vrm-animation/)
+
+
+***
+
+[【Blender】VRMファイルを扱う](https://styly.cc/ja/tips/blender-modeling-vrm/)
+
+
+***
+

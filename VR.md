@@ -131,3 +131,15 @@
 [EVMC4UとEasyMotionRecorderでキャラクターのモーションを記録する](https://styly.cc/ja/tips/evmc4u_easymotionrecorder_virtualmotioncapture/)
 
 ***
+
+[VRMモデルをfbxに変換](https://bibinbaleo.hatenablog.com/entry/2020/03/15/150545)
+
+***
+
+[モーションキャプチャーを使ったオリジナルアニメーション作成](https://styly.cc/ja/tips/motioncapture-animation_ytomi/#Final_IK_18)
+
+***
+
+[VRMファイルをUnityで編集できるようにする](https://note.com/yunon_vtuber/n/nb1ec7e033bab)
+
+***

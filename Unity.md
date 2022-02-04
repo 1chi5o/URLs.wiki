@@ -220,4 +220,20 @@
 
 ***
 
+[シェーダー芸人](https://qiita.com/kaneta1992/items/7fe9b47cc6c0836222af)
+
+***
+
+[水面っぽいシェーダー](https://note.com/nemunemunotarou/n/n211c55d669f7)
+
+***
+
+[MK Glow Free](https://baba-s.hatenablog.com/entry/2018/01/15/230400)
+
+***
+
+[ハシゴの3DモデルからDNAのらせん構造を作る](https://indie-du.com/entry/2018/07/18/190000)
+
+***
+
 []()

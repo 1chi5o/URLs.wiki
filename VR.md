@@ -127,3 +127,7 @@
 [人型3Dモデルが作れるAdobe Fuseの特徴](https://www.crossroad-tech.com/entry/AdobeCC_Fuse_Mixamo)
 
 ***
+
+[EVMC4UとEasyMotionRecorderでキャラクターのモーションを記録する](https://styly.cc/ja/tips/evmc4u_easymotionrecorder_virtualmotioncapture/)
+
+***

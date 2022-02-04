@@ -56,3 +56,27 @@
 
 
 [ゲーム開発Git(鈴木講師)](https://github.com/dsuz/unity-game-dev1-1st-term-2021/wiki)
+
+
+***
+
+[スマホアプリ特有のUI作成](https://watablog.tech/2019/08/22/post-200/)
+
+
+***
+
+[ダイヤル式の操作パネル](https://note.com/upfrontier/n/n36d49547d39b)
+
+
+***
+
+[角丸ボタン](https://note.com/hikohiro/n/n4dfce7380e42)
+
+
+***
+
+[Timeline[Unity]を使った歌詞演出](https://styly.cc/ja/tips/lyricsparticlelive_ytomi/)
+
+
+***
+

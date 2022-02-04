@@ -101,3 +101,11 @@
 
 
 [VRoidのUnityでのテクスチャ設定方法](https://shinrinmusic.com/vroid-unity-texture/)
+
+
+***
+
+[アイテムにタッチするとアニメーションが再生](https://prince9.hatenablog.com/entry/2019/04/16/063539)
+
+
+***

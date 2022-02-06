@@ -259,3 +259,13 @@ Unity系です
 ### [Game Server Services で所持品を管理](https://qiita.com/kazutomo/items/411e4a6c00b51865fe43)
 
 ***
+
+### [Unity for 遊技機](https://s.inside-games.jp/article/2016/01/08/94757.html)
+
+***
+
+### [ディスプレイ Unity 筐体](https://www.google.com/search?q=%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4+Unity+%E7%AD%90%E4%BD%93&client=ms-android-samsung-ss&sxsrf=AOaemvIoxxXrd1yKVLgRDwZdbObyb4jusA%3A1637748467460&ei=8w6eYY7BG4XihwPchLzgCA&oq=%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4+Unity+%E7%AD%90%E4%BD%93&gs_lcp=ChNtb2JpbGUtZ3dzLXdpei1zZXJwEAM6BwgjELADECc6BAgjECc6BggAEAgQHjoICAAQCBAEEB46BQghEKABOgQIHhAKSgQIQRgBSgQIQRgBUOcIWLM0YLY3aABwAHgAgAGZAogBwQ-SAQYwLjEwLjGYAQCgAQHIAQHAAQE&sclient=mobile-gws-wiz-serp)
+
+***
+
+### []()

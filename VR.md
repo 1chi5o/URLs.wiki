@@ -148,7 +148,7 @@ VR関係です
 
 ***
 
-### [pico](https://www.pico-interactive.com/jp/neo3.html)]
+### [pico](https://www.pico-interactive.com/jp/neo3.html)
 
 ***
 
